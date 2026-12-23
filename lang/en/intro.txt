@@ -1,0 +1,1 @@
+Compares this wiki's DokuWiki and Cloudflare settings with the recommended setup. **Apply** fixes one item. Cloudflare changes are limited to this wiki's host name (configuration and cache rules), so other sites on the same zone are not affected; zone-wide settings are only reported. Every change is recorded below.

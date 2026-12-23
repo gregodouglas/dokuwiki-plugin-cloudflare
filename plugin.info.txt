@@ -1,0 +1,7 @@
+base   cloudflare
+author Gregory Douglas
+email  192821+gregodouglas@users.noreply.github.com
+date   2026-12-23
+name   Cloudflare
+desc   Cloudflare Access single sign-on and origin enforcement, a settings check that lines Cloudflare and DokuWiki up, host-only cache purge and Turnstile
+url    https://github.com/gregodouglas/dokuwiki-plugin-cloudflare

@@ -1,0 +1,18 @@
+{
+    "name": "dokuwiki-plugin-cloudflare",
+    "private": true,
+    "description": "Development tooling only: formatting and linting. Not needed to use the plugin.",
+    "license": "MIT",
+    "scripts": {
+        "lint": "npm run lint:css && npm run format:check",
+        "lint:css": "stylelint \"**/*.less\"",
+        "format": "prettier --write . && stylelint --fix \"**/*.less\"",
+        "format:check": "prettier --check ."
+    },
+    "devDependencies": {
+        "postcss-less": "9.0.0",
+        "prettier": "3.10.3",
+        "stylelint": "18.2.0",
+        "stylelint-config-recommended": "19.1.0"
+    }
+}
